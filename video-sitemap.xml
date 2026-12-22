@@ -1,10 +1,10 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://www.kansei.se/ultraljud/axel/ac-ledsartros/film/</loc>
     <lastmod>2026-11-03</lastmod>
     <video:video>
-      <video:thumbnail_loc>https://www.kansei.se/kansei-media/5473a21cc8d96133c73093d22f9c10d2dc43ebb06d1718af8efd61519e64143e.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.kansei.se/bilder/ultraljud/ac-ledsartros/injektion-poster.jpg</video:thumbnail_loc>
       <video:title>Ultraljudsvägledd hyaluroninjektion i AC-leden</video:title>
       <video:description>Se nålen i realtid när AC-leden behandlas med Sinogel. Ett kort bildstopp visar nålen, ledkapseln och vävnaderna runt AC-leden. Sedan fortsätter ultraljudsfilmen från injektionen.</video:description>
       <video:content_loc>https://www.kansei.se/bilder/ultraljud/ac-ledsartros/hyaluroninjektion-ac-led.mp4</video:content_loc>
@@ -37,7 +37,7 @@
     <loc>https://www.kansei.se/hyaluronsyra/sinovial-sinogel/film/</loc>
     <lastmod>2026-10-27</lastmod>
     <video:video>
-      <video:thumbnail_loc>https://www.kansei.se/kansei-media/363c0a39b7e3ccf70024ebe05f1b1f6c7285fe7c06f46476ad4b2531bc37ee15.webp</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.kansei.se/bilder/filmer/sinovial-sinogel-pris-bokning.20261020.webp</video:thumbnail_loc>
       <video:title>Skillnad, pris och bokning för Sinovial och Sinogel</video:title>
       <video:description>Se Carl-Robert Kårell på Kansei vid Odenplan förklara Sinovial HL 64, Sinogel, priser för en och två leder, direktbokning och valfri konsultation.</video:description>
       <video:content_loc>https://www.kansei.se/assets/video/sinovial-sinogel-pris-bokning.20261105.mp4</video:content_loc>
@@ -48,7 +48,7 @@
     <loc>https://www.kansei.se/ultraljud/halsena/film/</loc>
     <lastmod>2026-10-27</lastmod>
     <video:video>
-      <video:thumbnail_loc>https://www.kansei.se/kansei-media/cc3e50e023ab5226c9d508e9da50c3a94464dee1f0c06e4cb7f7e17731f1d6a2.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.kansei.se/bilder/ultraljud/halsena/doppler-poster.jpg</video:thumbnail_loc>
       <video:title>SMI-film av hälsena med tendinos</video:title>
       <video:description>SMI-film i tvärsnitt med blodflödessignaler i och kring senområdet, bedömda som neovaskularisering av undersökaren. Filmen och längdsnittet visar olika snitt. Anatomilagrets små röda kärlförgreningar är en pedagogisk illustration av kärlfyndet.</video:description>
       <video:content_loc>https://www.kansei.se/bilder/ultraljud/halsena/doppler-smi.20261016.mp4</video:content_loc>
@@ -59,7 +59,7 @@
     <loc>https://www.kansei.se/ultraljud/kalkaxel/film/</loc>
     <lastmod>2026-10-27</lastmod>
     <video:video>
-      <video:thumbnail_loc>https://www.kansei.se/kansei-media/5926b5e5b9f11952f90bc189a77992f8bc75057d6812d15d80ee757b2ccbb349.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.kansei.se/bilder/ultraljud/kalkaxel/kalk-film-poster.jpg</video:thumbnail_loc>
       <video:title>Ultraljudsfilm av kalk i supraspinatussenan</video:title>
       <video:description>Originalfilm från Kansei som visar kalkinlagringarna i den påverkade supraspinatussenan i närliggande snitt. Fallet omfattar också en samtidig senskada.</video:description>
       <video:content_loc>https://www.kansei.se/bilder/ultraljud/kalkaxel/kalk-supraspinatus.20261016.mp4</video:content_loc>
@@ -70,7 +70,7 @@
     <loc>https://www.kansei.se/ultraljud/kalkaxel/film/dynamiskt-ultraljud/</loc>
     <lastmod>2026-10-27</lastmod>
     <video:video>
-      <video:thumbnail_loc>https://www.kansei.se/kansei-media/ad3f2546eef595c414d71e3d51e33748c97bd208c1f537cd9022899b93734830.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.kansei.se/bilder/ultraljud/kalkaxel/dynamisk-film-poster.jpg</video:thumbnail_loc>
       <video:title>Dynamiskt ultraljud av supraspinatus under axeltaket</video:title>
       <video:description>Dynamiskt ultraljud från Kansei av vävnaderna under akromion, skuldertaket. Sekvensen visar området medan armen rör sig.</video:description>
       <video:content_loc>https://www.kansei.se/bilder/ultraljud/kalkaxel/supraspinatus-under-akromion.20261016.mp4</video:content_loc>
@@ -92,10 +92,10 @@
     <loc>https://www.kansei.se/ultraljud/kna/film/</loc>
     <lastmod>2026-10-27</lastmod>
     <video:video>
-      <video:thumbnail_loc>https://www.kansei.se/kansei-media/9240bfe34d284f90e190997d27d7518ae797ee0580e5678226b0b9df021aad87.webp</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.kansei.se/bilder/ultraljud/kna/ledvatska-ultraljud.webp</video:thumbnail_loc>
       <video:title>Ultraljud av ledvätska ovanför knäskålen</video:title>
       <video:description>Kanseis ultraljudsfilm av ökad ledvätska i den suprapatellära recessen. Filmen kompletterar stillbilden och anatomiförklaringen på knäsidan.</video:description>
-      <video:content_loc>https://www.kansei.se/kansei-media/3fe0a03d9e697766918ac5a8d3ba0befffdc395ab8f780e06de774f655f14319.mp4</video:content_loc>
+      <video:content_loc>https://www.kansei.se/bilder/ultraljud/kna/ledvatska.mp4</video:content_loc>
       <video:publication_date>2026-10-14T11:32:54+02:00</video:publication_date>
     </video:video>
   </url>
@@ -103,10 +103,10 @@
     <loc>https://www.kansei.se/ultraljud/kna/film/bakercysta/</loc>
     <lastmod>2026-10-27</lastmod>
     <video:video>
-      <video:thumbnail_loc>https://www.kansei.se/kansei-media/ec036da9b0cf0cc9fdfa3b9224415bdb0f4c053f9dd33dbab887a3327134c386.webp</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.kansei.se/bilder/ultraljud/kna/bakercysta-ultraljud.webp</video:thumbnail_loc>
       <video:title>Ultraljud av Bakercysta i knävecket</video:title>
       <video:description>Ultraljudssekvens från Kansei med en Bakercysta. Stillbilden och anatomilagret på sidan förklarar den vätskefyllda förändringen.</video:description>
-      <video:content_loc>https://www.kansei.se/kansei-media/05dc8e561de5eebe482f69f5b3d9f552efc27f0a38300a625b0db68dc10fbfe5.mp4</video:content_loc>
+      <video:content_loc>https://www.kansei.se/bilder/ultraljud/kna/bakercysta.mp4</video:content_loc>
       <video:publication_date>2026-10-14T11:32:54+02:00</video:publication_date>
     </video:video>
   </url>
@@ -125,7 +125,7 @@
     <loc>https://www.kansei.se/ultraljud/axel/ac-ledsskada/film/</loc>
     <lastmod>2026-10-27</lastmod>
     <video:video>
-      <video:thumbnail_loc>https://www.kansei.se/kansei-media/52a7b9ab40b5afaac88b491ddaa85cb7a3d34aaae63f000d79671c05d05805d0.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.kansei.se/bilder/ultraljud/ac-led/ac-poster.jpg</video:thumbnail_loc>
       <video:title>Dopplerfilm av AC-ledregionen efter skada</video:title>
       <video:description>Originalfilm från Kansei med Doppler av AC-ledregionen efter skada. Filmen kompletterar stillbilderna och jämförelsen med motsatt sida.</video:description>
       <video:content_loc>https://www.kansei.se/bilder/ultraljud/ac-led/ac-doppler.mp4</video:content_loc>
@@ -136,7 +136,7 @@
     <loc>https://www.kansei.se/ultraljud/axel/ac-ledsskada/film/kort-sekvens/</loc>
     <lastmod>2026-10-27</lastmod>
     <video:video>
-      <video:thumbnail_loc>https://www.kansei.se/kansei-media/ef09c5e14bd93efc45eacfaad81ddc830c4914085575397b9d92c57c996b22b8.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.kansei.se/bilder/ultraljud/ac-led/ac-kort-poster.20261015.jpg</video:thumbnail_loc>
       <video:title>Kort Dopplersekvens av AC-ledregionen efter skada</video:title>
       <video:description>En andra, kort Dopplersekvens från Kanseis undersökning av AC-ledregionen. Färgsignalerna behöver tolkas i det kliniska sammanhanget.</video:description>
       <video:content_loc>https://www.kansei.se/bilder/ultraljud/ac-led/ac-doppler-kort.mp4</video:content_loc>
@@ -147,10 +147,10 @@
     <loc>https://www.kansei.se/ultraljud/kna/artros-ledband-hyaluron/film/</loc>
     <lastmod>2026-10-31</lastmod>
     <video:video>
-      <video:thumbnail_loc>https://www.kansei.se/kansei-media/6b4405fb64d9c06b46934447b113dc19a4b189e57ff8a5b4ed64af49d117f4f4.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://www.kansei.se/bilder/ultraljud/kna/artros-ledband/film-poster.jpg</video:thumbnail_loc>
       <video:title>Ultraljud och hyaluroninjektion vid knäartros</video:title>
       <video:description>Se originalultraljud, anatomibilder och en ultraljudsvägledd Sinovialinjektion i knäleden. Originalfilm från Kansei vid Odenplan i Stockholm.</video:description>
-      <video:content_loc>https://www.kansei.se/kansei-media/0584f707b78712979368c71a6c50f4804c8ec20eccc8e69798481b1930e6f2bb.mp4</video:content_loc>
+      <video:content_loc>https://www.kansei.se/bilder/ultraljud/kna/artros-ledband/knaartros-hyaluron.mp4</video:content_loc>
       <video:publication_date>2026-10-27T15:45:35+01:00</video:publication_date>
     </video:video>
   </url>

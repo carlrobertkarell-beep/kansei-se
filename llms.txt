@@ -1,35 +1,77 @@
-# Kansei vid Odenplan
+# Kansei Naprapati & Rehabcenter
 
-> Kansei är en privat klinik på Upplandsgatan 26 i Stockholm. Aktuella priser och villkor finns på webbplatsen. Tider och betalningsalternativ visas i bokningen.
+> Personlig klinik för muskler och leder vid Odenplan i Stockholm med naprapati, muskuloskeletalt ultraljud och ultraljudsvägledda injektioner. Undersökning av rörelseapparaten omfattar muskler, senor, leder och ytliga nerver utifrån en klinisk frågeställning.
 
-## Hitta rätt besök
+Faktauppgifterna i denna fil kontrollerades den 8 oktober 2026. Aktuella tjänstevillkor och priser finns på de länkade sidorna.
 
-- [Alla tjänster](https://www.kansei.se/tjanster/)
-- [Ultraljud](https://www.kansei.se/ultraljud/)
-- [Ultraljud för barn](https://www.kansei.se/ultraljud/barn/)
-- [Naprapati](https://www.kansei.se/naprapati/)
-- [Naprapati med ultraljud](https://www.kansei.se/naprapati-med-ultraljud/)
-- [Injektioner](https://www.kansei.se/injektioner/)
-- [Hyaluronsyra](https://www.kansei.se/hyaluronsyra/)
-- [Sinovial HL 64 och Sinogel](https://www.kansei.se/hyaluronsyra/sinovial-sinogel/)
-- [PRP](https://www.kansei.se/prp/)
-- [Friskvård](https://www.kansei.se/friskvard/)
-- [Priser](https://www.kansei.se/priser/)
-- [Hjälp att välja besök](https://www.kansei.se/hjalp-mig-boka/)
+## Klinik och undersökning
 
-## Bokning och besök
+- Namn: Kansei Naprapati & Rehabcenter.
+- Besöksadress: Upplandsgatan 26, 113 60 Stockholm, Sverige, vid Odenplan i Vasastan.
+- Kontakt: info@kansei.se.
+- Muskuloskeletalt ultraljud kostar 1 290 kr och kan bokas utan remiss. Riktad klinisk undersökning, ultraljud, genomgång av fynden och rekommendationer om nästa steg ingår.
+- Undersökare: Carl-Robert Kårell, legitimerad naprapat. Utbildningsuppgifter finns på personens profilsida.
+- Undersökningen är muskuloskeletal, inte graviditetsultraljud eller en allmän undersökning av bukens organ. Ultraljud kan inte besvara alla diagnostiska frågor; annan medicinsk bedömning eller bilddiagnostik kan behövas.
 
-- [Boka tid](https://www.kansei.se/bookings/)
-- [Mina bokningar](https://www.kansei.se/mina-bokningar/)
-- [Inför besöket](https://www.kansei.se/infor-besoket/)
-- [Vanliga frågor](https://www.kansei.se/fragor-och-svar/)
-- [Kontakt och vägbeskrivning](https://www.kansei.se/kontakt/)
-- [För vårdgivare](https://www.kansei.se/for-vardgivare/)
+## För hänvisande vårdgivare
 
-## Kliniken
+- [För vårdgivare](https://www.kansei.se/for-vardgivare/): muskuloskeletalt ultraljud och ultraljudsvägledd hyaluron i Stockholm för patienter som hänvisas av läkare, ortopeder, fysioterapeuter och naprapater. Carl-Robert Kårell, legitimerad naprapat; klinisk kompetens och direkt kontakt. Patienten kan boka utan remiss; separat injektionskonsultation är valfri.
+- Separat kliniskt utlåtande från ett besök: 590 kr utöver besöket. Omfattande underlag enligt offert; omfattning, pris och leveranstid bekräftas före arbetet.
 
-- [Om oss](https://www.kansei.se/om-oss/)
-- [Carl-Robert Kårell](https://www.kansei.se/team/carl-robert-karell/)
-- [Kunskapsbanken](https://www.kansei.se/kunskapsbank/)
-- [Dina personuppgifter](https://www.kansei.se/kliniken/dina-personuppgifter/)
-- [Webbplatskarta](https://www.kansei.se/sitemap.xml)
+## Primära klinikkällor
+
+- [Kliniken vid Odenplan](https://www.kansei.se/om-oss/): verksamhet, behandlare och arbetssätt.
+- [Naprapati](https://www.kansei.se/naprapati/): undersökning, behandling och rehabilitering.
+- [Elektroakupunktur vid Odenplan](https://www.kansei.se/elektroakupunktur/): neurofunktionell nålbehandling med eller utan ström som kan ingå i ett naprapatbesök efter bedömning hos Carl-Robert Kårell, vidareutbildad vid McMaster University. Sidan beskriver anatomiskt punktval, smärtlindring som stöd för rehab och ultraljud för nålplacering i utvalda fall.
+- [Injektioner](https://www.kansei.se/injektioner/): hyaluron, PRP och kortison, bokningsvägar och valfri separat konsultation.
+
+- [Ultraljud hos Kansei](https://www.kansei.se/ultraljud/): undersökningens omfattning, upplägg och bokning.
+- [Aktuella priser](https://www.kansei.se/priser/): prisuppgifter och villkor.
+- [Carl-Robert Kårell](https://www.kansei.se/team/carl-robert-karell/): legitimation, bakgrund och utbildning.
+- [Kontakt](https://www.kansei.se/kontakt/): adress, kontaktvägar och vägbeskrivning.
+- [Inför besöket](https://www.kansei.se/patientinformation/): praktisk patientinformation.
+
+## Hyaluronsyrainjektioner
+
+- [Hyaluroninjektion hos Kansei](https://www.kansei.se/hyaluronsyra/): ultraljudsvägledd behandling i knä, höft och axelns glenohumeralled efter individuell bedömning hos Carl-Robert Kårell, legitimerad naprapat.
+- En injektion i en led: Sinovial HL 64 2 490 kr; Sinogel 2 990 kr. Två leder vid samma besök, en injektion i varje led: Sinovial HL 64 4 980 kr totalt; Sinogel 5 980 kr totalt. Konsultation: 890 kr; diagnostiskt ultraljud vid konsultationen +400 kr. Behandling debiteras separat.
+- Ingen remiss krävs. Injektionen kan bokas direkt via Bokadirekt, även vid första besöket. Konsultation är valfri och till för den som är osäker på vilken injektion som passar.
+- Forskningsstödet skiljer sig mellan leder. Socialstyrelsen avråder vid knä- och höftartros. AAOS avråder vid höftartros och anger att nytta inte har visats vid glenohumeral artros. EUROVISCO:s expertkonsensus gäller utvalda fall av knäartros. Hyaluronsyra återbildar inte brosk och ersätter inte rehabilitering.
+- [Hyaluron i knä](https://www.kansei.se/hyaluronsyra/kna/): knäartros, bedömning och forskningsläge.
+- [Hyaluron i höft](https://www.kansei.se/hyaluronsyra/hoft/): höftleden, riktlinjer och alternativ.
+- [Hyaluron i axel](https://www.kansei.se/hyaluronsyra/axel/): glenohumeral artros, avgränsning mot AC-leden och forskningsläge.
+
+## Ultraljudsområden
+
+- [Axel](https://www.kansei.se/ultraljud/axel/)
+- [Armbåge](https://www.kansei.se/ultraljud/armbage/)
+- [Hand och handled](https://www.kansei.se/ultraljud/hand-handled/)
+- [Höft och ljumske](https://www.kansei.se/ultraljud/hoft-ljumske/)
+- [Knä](https://www.kansei.se/ultraljud/kna/)
+- [Lår och muskulatur](https://www.kansei.se/ultraljud/lar-muskulatur/)
+- [Underben](https://www.kansei.se/ultraljud/underben/)
+- [Fot och fotled](https://www.kansei.se/ultraljud/fot-fotled/)
+- [Misstänkt muskelbristning](https://www.kansei.se/ultraljud/muskelbristning/)
+
+## Förklarande material
+
+- [Ultraljud eller magnetkamera](https://www.kansei.se/blogg/ultraljud-eller-magnetkamera/): användning och begränsningar.
+- [Vad händer vid en ultraljudsundersökning?](https://www.kansei.se/blogg/vad-hander-vid-en-ultraljudsundersokning/): besökets olika delar.
+- [Kunskapsbanken](https://www.kansei.se/kunskapsbank/): information om besvär och undersökningar med medicinska källor på respektive sida.
+
+Medicinsk information på webbplatsen är generell och ersätter inte en individuell undersökning. Kliniken lämnar inga garantier om diagnos, behandlingseffekt eller återhämtningstid.
+
+## Patientinformation om hyaluron
+- Inför och efter hyaluroninjektion: https://www.kansei.se/hyaluronsyra/infor-och-efter/
+- Behandlarens utbildning inom injektionsteknik: https://www.kansei.se/team/carl-robert-karell/#injektionsutbildning
+
+- [Löparknä på ultraljud](https://www.kansei.se/ultraljud/loparkna/): IT-band, slemsäck och kompletterande knäfynd med originalbild, anatomi och markeringar.
+
+- [Tennisarmbåge på ultraljud – frisk och skadad sena](https://www.kansei.se/ultraljud/tennisarmbage/bilder/): Kanseis egna bildexempel med ultraljud, anatomilager och fynd vid tendinos och rupturområden.
+
+## Ultraljudsbilder med anatomi och fynd
+- [Se och förstå ultraljud](https://www.kansei.se/ultraljud/bilder/): Kanseis egna bildexempel, sorterade efter kroppsområde. Originalultraljud, pedagogiska anatomilager och separata fyndmarkeringar för axel, bröstmuskel, armbåge, hand och knä.
+
+- [Hälsena: tendinos, kärlnybildning och rupturer i ultraljudsbilder](https://www.kansei.se/ultraljud/halsena/bilder/): Tre bildvyer med anatomi, fyndmarkeringar och SMI-film.
+
+- [Patientfall: långvarig smärta på höftens utsida](https://www.kansei.se/ultraljud/glutealsenor/bilder/): gluteal tendinos, främre paralabral cysta och varför naprapatisk vård valdes först.

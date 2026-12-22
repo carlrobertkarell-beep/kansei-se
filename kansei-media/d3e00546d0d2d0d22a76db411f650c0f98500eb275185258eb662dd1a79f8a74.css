@@ -1,0 +1,26 @@
+@layer kansei-view196 {
+ @media(min-width:900px){
+   html body main#content .ch-page.clinic-overview[data-category-hub][data-view="vaskulart"] .overview-guide .overview-symptoms,html body main#content .ch-page.clinic-overview[data-category-hub][data-view="vaskulart"] .overview-directory .overview-services {display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
+   html body main#content .ch-page.clinic-overview[data-category-hub][data-view="vaskulart"] .overview-panels .overview-feature-copy strong{font-size:clamp(23px,2.1vw,39px)!important;overflow-wrap:normal!important;text-wrap:balance!important}
+ }
+ html body main#content [data-view="benens-artarer"] .v201-alert a{color:inherit!important;text-decoration:underline}
+}
+@layer kansei-view196 {
+ html body[data-page="benens-artarer"] #site-header.kh .kh-frame .kh-nav-inner .kh-nav-item[data-section="vaskulart"]>.kh-trigger{border-bottom-color:#31e4c4}
+}
+@layer kansei-view196 {
+  html body #content [data-view="benens-artarer"] .ax-intro-call .k214-compact {display:none!important}
+  @media(max-width:500px){
+    html body #content [data-view="benens-artarer"] .ax-intro-call .k214-compact {display:inline!important}
+    html body #content [data-view="benens-artarer"] .ax-intro-call .k214-wide {display:none!important}
+    html body[data-page] #content [data-view="benens-artarer"] .service69.v201 .ax-intro .ax-intro-content .ax-intro-actions:has(>a:nth-child(2):last-child) {width:calc(100% - 58px)!important;max-width:320px!important;--k-type:clamp(14px,4.1vw,17px)}
+    html body[data-page] #content [data-view="benens-artarer"] .service69.v201 .ax-intro .ax-intro-content .v201-alert{margin-right:53px!important}
+  }
+}
+@layer kansei-view196 {
+  @media(max-width:1199px) and (hover:none){
+   html body #site-header.kh :is(#menu-klinik,#mobile-menu-klinik) .kh-columns a.kh-service:hover:not(:active,:focus-visible) {background:transparent!important;color:#135269!important}
+   html body #site-header.kh :is(#menu-klinik,#mobile-menu-klinik) .kh-columns a.kh-service:hover:not(:active,:focus-visible) .kh-service-name {color:#135269!important}
+   html body #site-header.kh :is(#menu-klinik,#mobile-menu-klinik) .kh-columns a.kh-service:hover:not(:active,:focus-visible) .kh-description {color:#859ba3!important}
+  }
+}

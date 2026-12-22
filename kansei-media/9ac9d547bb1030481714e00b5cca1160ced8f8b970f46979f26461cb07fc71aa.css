@@ -1,0 +1,48 @@
+html.k229-open,html.k229-open body{overflow:hidden!important;overscroll-behavior:none}#site-header .kh-book[data-k229-cart]{white-space:nowrap}#site-header .k229counter{border-radius:50%;background:#32e2c6;color:#124c60;display:inline-grid;width:22px;height:22px;place-items:center;margin:0 3px;font-size:12px}#site-header .kh-book:has(.k229counter){padding-inline:13px;font-size:14px;min-width:max-content}html body #site-header.kh .kh-top a.kh-book[data-k229-cart]:has(.k229counter){display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:4px!important;border-radius:28px!important;background:#f2eae7!important;color:#135269!important;white-space:nowrap!important;text-decoration:none!important}
+html body #site-header.kh .kh-top a.kh-book[data-k229-cart] .k229counter,#actions198 .k229counter{color:#135269!important;background:#32e2c6!important;display:inline-grid!important;place-items:center;min-width:20px;height:20px;border-radius:50%;font-size:12px!important;font-weight:650;padding:0 2px}
+html body #site-header.kh .kh-top a.kh-book[data-k229-cart] .k229money{color:inherit!important}
+@media(max-width:639px){html body #site-header.kh .kh-top a.kh-book[data-k229-cart]:has(.k229counter){position:absolute!important;right:60px!important;top:50%!important;transform:translateY(-50%)!important;gap:2px!important;min-width:0!important;width:auto!important;margin:0!important;padding:5px 10px!important;height:38px!important;font-size:12px!important;line-height:1.2!important;visibility:visible!important;opacity:1!important;pointer-events:auto!important}}
+@media(max-width:369px){html body #site-header.kh .kh-top a.kh-book[data-k229-cart] .k229money{display:none!important}}
+#kansei229{font-family:'Kansei Editorial',Arial,sans-serif}
+html body #site-header.kh .kh-top .kb-saved{display:inline-flex!important;justify-content:center;align-items:center;margin-left:auto;white-space:nowrap;gap:4px;padding:10px 18px;font:580 14px/1.35 'Kansei Editorial',Arial,sans-serif;letter-spacing:-.02em;color:#135269!important;background:#f2eae7;border:0;border-radius:28px;cursor:pointer}
+html body #site-header.kh .kh-top .kb-saved:not(:has(.k229counter)){display:none!important}
+html body #site-header.kh .kh-top .kb-saved .k229counter{margin:0 2px;color:#135269;background:#32e2c6;min-width:21px;height:21px;font-weight:580;display:inline-grid;place-items:center;border-radius:50%}
+html body #site-header.kh .kh-top .kb-saved:has(.k229counter)+.kh-book{margin-left:0!important}
+html body #site-header .kh-top:has(.kb-saved .k229counter) .kh-proof{flex-shrink:0}
+@media(min-width:951px) and (max-width:1450px){html body #site-header.kh .kh-top:has(.kb-saved .k229counter) a.kh-proof{display:none!important}}
+@media(max-width:950px){
+html body #site-header.kh .kh-top .kb-saved:has(.k229counter){display:flex!important;position:absolute;right:58px;top:50%;transform:translateY(-50%);padding:6px 12px;font-size:13px;gap:2px}
+html body #site-header.kh .kh-top .kb-saved .k229money{display:none}}
+@media(max-width:364px){html body #site-header.kh .kh-top .kb-saved:has(.k229counter){font-size:11px;padding:5px 7px;right:50px}}
+body[data-page=bookings] #actions198 a:last-child{display:none!important}
+@media(min-width:1101px){html body[data-page=bookings] #actions198{bottom:22px!important}}
+
+@media(max-width:1199px){
+ html body #site-header.kh#site-header .kh-frame .kh-top a.kh-book[data-catalog230]{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;visibility:visible!important;position:absolute!important;
+  top:50%!important;transform:translateY(-50%)!important;right:55px!important;left:auto!important;bottom:auto!important;opacity:1!important;pointer-events:auto!important;
+  background:#32e2c6!important;color:#135269!important;white-space:nowrap!important;width:auto!important;min-width:0!important;height:37px!important;min-height:0!important;
+  margin:0!important;padding:0 16px!important;font:560 14px/1 'Kansei Editorial',Arial,sans-serif!important;letter-spacing:-.02em!important;border-radius:26px!important;text-decoration:none!important;z-index:2
+ }
+ html body #site-header.kh#site-header .kh-top .kb-saved:has(.k229counter){display:inline-flex!important;position:absolute!important;transform:translateY(-50%);top:50%;right:174px;gap:3px;padding:5px 9px;font-size:13px}
+ html body #site-header.kh#site-header .kh-top .kb-saved .k229money{display:none!important}
+}
+@media(max-width:510px){
+ html body #site-header.kh#site-header .kh-top .kb-saved:has(.k229counter){font-size:0!important;padding:0!important;gap:0;min-width:30px;height:30px;justify-content:center;background:#f2eae7!important}
+ html body #site-header.kh#site-header .kh-top .kb-saved .k229counter{font-size:13px!important;color:#135269;background:none;margin:0}
+}
+@media(max-width:374px){
+ html body #site-header.kh#site-header .kh-frame .kh-top a.kh-book[data-catalog230]{font-size:13px!important;right:43px!important;padding-inline:12px!important;height:35px!important}
+ html body #site-header.kh#site-header .kh-top .kb-saved:has(.k229counter){right:143px}
+ html body #site-header.kh#site-header .kansei-brand{max-width:90px!important}
+}
+@media(max-width:1199px){
+ html body #site-header.kh#site-header .kh-frame .kh-top .kh-phone{display:none!important}
+ html body #site-header.kh#site-header .kh-frame .kh-top a.kh-book[data-catalog230]{right:66px!important}
+ html body #site-header.kh#site-header .kh-top .kb-saved:has(.k229counter){right:185px}
+}
+@media(max-width:374px){
+ html body #site-header.kh#site-header .kh-frame .kh-top a.kh-book[data-catalog230]{right:62px!important}
+ html body #site-header.kh#site-header .kh-top .kb-saved:has(.k229counter){right:162px}
+}
+

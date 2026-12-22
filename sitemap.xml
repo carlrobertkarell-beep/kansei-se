@@ -1,1190 +1,239 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-  <url>
-    <loc>https://www.kansei.se/</loc>
-    <lastmod>2026-11-18</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/kb7f0805cfb.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/kliniken/carl-robert-ultraljud-mobil.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/osteofyter-ultraljud.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/osteofyter-anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/akupunktur/</loc>
-    <lastmod>2026-11-11</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/elektroakupunktur/</loc>
-    <lastmod>2026-11-07</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/benhinneinflammation-loparens-vanligaste-stopp/</loc>
-    <lastmod>2026-09-16</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/diskbrack-symtom-forlopp-behandling/</loc>
-    <lastmod>2026-10-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/frusen-skuldra-faser-och-behandling/</loc>
-    <lastmod>2026-11-09</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/halsenesmarta-vila-racker-inte/</loc>
-    <lastmod>2026-10-23</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/halsporre-plantarfasciit-sa-blir-du-av-med-den/</loc>
-    <lastmod>2026-10-04</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/ischias-nar-ar-det-brattom/</loc>
-    <lastmod>2026-10-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/kalkaxel-sa-behandlas-den/</loc>
-    <lastmod>2026-11-06</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/karpaltunnelsyndrom-domningar-i-handerna/</loc>
-    <lastmod>2026-10-08</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/knaartros-vad-du-kan-gora/</loc>
-    <lastmod>2026-11-10</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/ledvatska-ultraljud.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/loparkna-eller-hopparkna/</loc>
-    <lastmod>2026-11-04</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/musarm-nar-armen-sager-ifran/</loc>
-    <lastmod>2026-09-16</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/muskelbristning-hur-allvarlig-ar-den/</loc>
-    <lastmod>2026-10-25</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/nacksparr-vad-gor-jag-nu/</loc>
-    <lastmod>2026-10-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/naprapat-fysioterapeut-kiropraktor-eller-ortoped/</loc>
-    <lastmod>2026-11-04</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/ont-i-hoften-artros-trokanterit-eller-rygg/</loc>
-    <lastmod>2026-10-23</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/prp-eller-hyaluronsyra-vid-knaartros/</loc>
-    <lastmod>2026-11-10</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/prp-eller-kortison/</loc>
-    <lastmod>2026-10-19T18:49:23+02:00</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/prp-i-axeln-nar-ar-det-aktuellt/</loc>
-    <lastmod>2026-10-19T18:49:23+02:00</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/ryggskott-forsta-48-timmarna/</loc>
-    <lastmod>2026-10-31</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/sa-gar-en-prp-behandling-till/</loc>
-    <lastmod>2026-11-09</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/tennisarmbage-behandling-som-fungerar/</loc>
-    <lastmod>2026-10-05</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/ultraljud-eller-magnetkamera/</loc>
-    <lastmod>2026-10-25</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/en/</loc>
-    <lastmod>2026-11-18</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/fragor-och-svar/</loc>
-    <lastmod>2026-10-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/hyaluronsyra/</loc>
-    <lastmod>2026-11-18</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/produkter/ibsa-sinogel.20261017.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/produkter/ibsa-sinovial-hl64.20261017.png</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/injektioner/</loc>
-    <lastmod>2026-11-16</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/kontakt/</loc>
-    <lastmod>2026-10-16</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/kortison/</loc>
-    <lastmod>2026-10-19T18:49:23+02:00</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/naprapati/</loc>
-    <lastmod>2026-11-18</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/om-oss/</loc>
-    <lastmod>2026-10-07</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/patientinformation/</loc>
-    <lastmod>2026-10-07</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/priser/</loc>
-    <lastmod>2026-11-09</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/prp/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/produkter/arthrex-acp-blodprov.20261017.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/produkter/arthrex-acp-centrifugering.20261017.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/produkter/arthrex-acp-separation.20261017.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/produkter/arthrex-acp-system.20261017.png</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/rehabilitering/</loc>
-    <lastmod>2026-11-11</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/team/carl-robert-karell/</loc>
-    <lastmod>2026-10-16</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/team/magnus-wennerlund/</loc>
-    <lastmod>2026-09-16</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/tjanster/</loc>
-    <lastmod>2026-10-25</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kalkaxel/kalk-ultraljud.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kalkaxel/kalk.anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/hur-valjer-du-ratt-naprapat/</loc>
-    <lastmod>2026-10-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/ont-i-axeln-nar-du-lyfter-armen/</loc>
-    <lastmod>2026-11-05</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/domningar-i-handen-pa-natten/</loc>
-    <lastmod>2026-11-18</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/karpaltunnel/medianus-helbild.20261009.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/nar-ska-du-soka-vard-for-smarta/</loc>
-    <lastmod>2026-09-16</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/hyaluronsyra-vid-artros-vad-sager-evidensen/</loc>
-    <lastmod>2026-10-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/vad-hander-vid-en-ultraljudsundersokning/</loc>
-    <lastmod>2026-10-25</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/dry-needling-vad-ar-det-och-gor-det-ont/</loc>
-    <lastmod>2026-11-07</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/hjalp-mig-boka/</loc>
-    <lastmod>2026-11-18</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/kunskapsbank/axel/</loc>
-    <lastmod>2026-11-04</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/kunskapsbank/axel/ont-i-axeln-pa-natten/</loc>
-    <lastmod>2026-11-06</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kalkaxel/kalk-ultraljud.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/kunskapsbank/axel/rotatorkuffbesvar/</loc>
-    <lastmod>2026-10-30</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/kunskapsbank/</loc>
-    <lastmod>2026-11-11</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/kunskapsbank/kna/</loc>
-    <lastmod>2026-11-04</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/kunskapsbank/kna/ont-i-knat-i-trappor/</loc>
-    <lastmod>2026-10-28</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/kunskapsbank/kna/svullet-kna/</loc>
-    <lastmod>2026-11-05</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/ledvatska-ultraljud.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/axel/</loc>
-    <lastmod>2026-11-18</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kalkaxel/kalk-ultraljud.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kalkaxel/kalk.anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/overarm/</loc>
-    <lastmod>2026-10-25</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/armbage/</loc>
-    <lastmod>2026-11-05</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/underarm/</loc>
-    <lastmod>2026-10-25</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/hand-handled/</loc>
-    <lastmod>2026-11-05</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/hoft-ljumske/</loc>
-    <lastmod>2026-11-10</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/hoft/gmed.original.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/hoft-ljumske/ljumsksmarta-vid-lopning/</loc>
-    <lastmod>2026-11-11</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/ljumsksmarta-vid-lopning/adduktorsenfaste-anatomi.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/ljumsksmarta-vid-lopning/adduktorsenfaste-ultraljud.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/lar-muskulatur/</loc>
-    <lastmod>2026-10-25</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/kna/</loc>
-    <lastmod>2026-11-18</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/bakercysta-anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/bakercysta-ultraljud.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/brosk-anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/brosk-jamforelse-anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/brosk-jamforelse-ultraljud.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/brosk-ultraljud.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/ledvatska-anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/ledvatska-ultraljud.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/loparkna/itb-bursa-anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/loparkna/itb-bursa-ultraljud.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/loparkna/lateral-fluid-anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/loparkna/lateral-fluid-ultraljud.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/loparkna/posterior-meniscus-anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/loparkna/posterior-meniscus-ultraljud.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/menisk-anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/menisk-ultraljud.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/osteofyter-anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/osteofyter-ultraljud.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/underben/</loc>
-    <lastmod>2026-10-25</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/fot-fotled/</loc>
-    <lastmod>2026-11-05</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/langvarig-landryggssmarta/</loc>
-    <lastmod>2026-09-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/spinal-stenos-gangsmarta/</loc>
-    <lastmod>2026-09-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/nacksmarta-som-stralar-ut-i-armen/</loc>
-    <lastmod>2026-09-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/spanningshuvudvark-och-nackbesvar/</loc>
-    <lastmod>2026-09-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/bicepssenan-smarta-framtill-i-axeln/</loc>
-    <lastmod>2026-11-04</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/ac-leden-ont-ovanpa-axeln/</loc>
-    <lastmod>2026-10-12</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/axelsmarta-efter-fall/</loc>
-    <lastmod>2026-10-30</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/meniskbesvar-undersokning-och-rehab/</loc>
-    <lastmod>2026-11-04</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/bakercysta-svullnad-i-knavecket/</loc>
-    <lastmod>2026-09-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/patellofemoral-smarta-runt-knaskalen/</loc>
-    <lastmod>2026-09-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/ont-pa-utsidan-av-hoften/</loc>
-    <lastmod>2026-10-08</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/hoftartros-stelhet-och-gang/</loc>
-    <lastmod>2026-10-10</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/ljumsksmarta-adduktorer-och-hoft/</loc>
-    <lastmod>2026-11-09</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/golfarmbage-ont-pa-insidan/</loc>
-    <lastmod>2026-09-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/de-quervain-ont-vid-tummen/</loc>
-    <lastmod>2026-10-05</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/triggerfinger-finger-som-fastnar/</loc>
-    <lastmod>2026-09-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/ganglion-knol-pa-handleden/</loc>
-    <lastmod>2026-11-04</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/stukad-fotled-belastning-och-rehab/</loc>
-    <lastmod>2026-10-05</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/misstankt-halseneruptur/</loc>
-    <lastmod>2026-09-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/tibialis-posterior-ont-insida-fotled/</loc>
-    <lastmod>2026-11-18</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/mortons-neurom-smarta-i-framfoten/</loc>
-    <lastmod>2026-09-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/normalt-ultraljud-men-fortfarande-ont/</loc>
-    <lastmod>2026-09-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/forsta-ditt-ultraljudsutlatande/</loc>
-    <lastmod>2026-09-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/doppler-vid-ultraljud-av-senor/</loc>
-    <lastmod>2026-09-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/nervultraljud-eller-neurografi/</loc>
-    <lastmod>2026-09-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/forsta-besoket-hos-naprapat/</loc>
-    <lastmod>2026-10-19T18:49:23+02:00</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/uppfoljning-efter-naprapatbesok/</loc>
-    <lastmod>2026-10-19T18:49:23+02:00</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/ont-under-rehab-hur-tanka/</loc>
-    <lastmod>2026-09-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/borja-springa-igen-efter-skada/</loc>
-    <lastmod>2026-09-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/blogg/senbesvar-belastning-och-aterhamtning/</loc>
-    <lastmod>2026-09-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/svullet-kna/</loc>
-    <lastmod>2026-10-25</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/ledvatska-ultraljud.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/rotatorkuff/</loc>
-    <lastmod>2026-11-05</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/halsena/</loc>
-    <lastmod>2026-11-05</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/tennisarmbage/</loc>
-    <lastmod>2026-11-05</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/karpaltunnel/</loc>
-    <lastmod>2026-11-05</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/muskelbristning/</loc>
-    <lastmod>2026-11-05</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/plantarfascia/</loc>
-    <lastmod>2026-10-25</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/glutealsenor/</loc>
-    <lastmod>2026-10-25</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/patellarsena/</loc>
-    <lastmod>2026-10-25</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/de-quervain/</loc>
-    <lastmod>2026-10-25</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/bicepssena-axel/</loc>
-    <lastmod>2026-11-05</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/kalkaxel/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kalkaxel/dynamisk-film-poster.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kalkaxel/frisk-ultraljud.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kalkaxel/frisk.anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kalkaxel/kalk-film-poster.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kalkaxel/kalk-ultraljud.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kalkaxel/kalk.anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/bursit-axel/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/bursit-axel/bursit-vy-1.anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/bursit-axel/bursit-vy-1.original.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/bursit-axel/bursit-vy-2.anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/bursit-axel/bursit-vy-2.original.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/bursit-axel/subscapularis-film-poster.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/bursit-axel/subscapularis.anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/bursit-axel/subscapularis.original.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/bursit-axel/supraspinatus.anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/bursit-axel/supraspinatus.original.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/bakercysta/</loc>
-    <lastmod>2026-10-25</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/quadricepssena/</loc>
-    <lastmod>2026-10-25</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/ledvatska-ultraljud.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/fotledsstukning/</loc>
-    <lastmod>2026-10-25</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/ulnarisnerv/</loc>
-    <lastmod>2026-10-25</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/ganglion-handled/</loc>
-    <lastmod>2026-10-25</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/axel/bicepstendinopati/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/bicepssena/doppler-poster.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/bicepssena/langdsnitt-anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/bicepssena/langdsnitt-helbild.20261009.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/bicepssena/tvarsnitt-anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/bicepssena/tvarsnitt-helbild.20261009.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/axel/pectoralisruptur/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/pectoralis/langdsnitt-anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/pectoralis/langdsnitt-helbild.20261009.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/pectoralis/tvarsnitt-anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/pectoralis/tvarsnitt-helbild.20261009.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/hyaluronsyra/kna/</loc>
-    <lastmod>2026-11-18</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/osteofyter-ultraljud.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/hyaluronsyra/hoft/</loc>
-    <lastmod>2026-11-09</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/hyaluronsyra/axel/</loc>
-    <lastmod>2026-11-18</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/hyaluronsyra/infor-och-efter/</loc>
-    <lastmod>2026-11-18</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/hand-handled/karpaltunnelsyndrom/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/karpaltunnel/medianus-anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/karpaltunnel/medianus-helbild.20261009.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/for-vardgivare/</loc>
-    <lastmod>2026-10-25</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/axel/ac-ledsskada/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/ac-led/ac-led-anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/ac-led/ac-led.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/ac-led/ac-poster.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/ac-led/jamforelse-motsatt-anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/ac-led/jamforelse-motsatt.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/ac-led/jamforelse-skadad-anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/ac-led/jamforelse-skadad.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/ac-led/mjukdelsplan-anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/ac-led/mjukdelsplan.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/axel/ac-ledsartros/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/ac-ledsartros/ac-ledsartros-ultraljud.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/ac-ledsartros/anatomi.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/axel/paralabral-cysta/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/paralabral-cysta/lax-anatomi.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/paralabral-cysta/lax.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/paralabral-cysta/sax-anatomi.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/paralabral-cysta/sax.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/axel/frusen-skuldra/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/frusen-skuldra/axel-med-besvar.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/frusen-skuldra/axel-med-besvar-anatomi.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/frusen-skuldra/axel-utan-besvar.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/frusen-skuldra/axel-utan-besvar-anatomi.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/axel/ac-ledsartros/film/</loc>
-    <lastmod>2026-11-03</lastmod>
-    <video:video>
-      <video:thumbnail_loc>https://www.kansei.se/bilder/ultraljud/ac-ledsartros/injektion-poster.jpg</video:thumbnail_loc>
-      <video:title>Ultraljudsvägledd hyaluroninjektion i AC-leden</video:title>
-      <video:description>Se nålen i realtid när AC-leden behandlas med Sinogel. Ett kort bildstopp visar nålen, ledkapseln och vävnaderna runt AC-leden. Sedan fortsätter ultraljudsfilmen från injektionen.</video:description>
-      <video:content_loc>https://www.kansei.se/bilder/ultraljud/ac-ledsartros/hyaluroninjektion-ac-led.mp4</video:content_loc>
-      <video:publication_date>2026-11-03T12:36:37+01:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/hyaluronsyra/sinovial-sinogel/</loc>
-    <lastmod>2026-11-18</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/produkter/ibsa-sinogel.20261017.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/produkter/ibsa-sinovial-hl64.20261017.png</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/loparkna/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/loparkna/itb-bursa-anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/loparkna/itb-bursa-ultraljud.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/loparkna/lateral-fluid-anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/loparkna/lateral-fluid-ultraljud.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/loparkna/posterior-meniscus-anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/loparkna/posterior-meniscus-ultraljud.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/tennisarmbage/bilder/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/armbage/tennisarmbage/frisk-anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/armbage/tennisarmbage/frisk-ultraljud.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/armbage/tennisarmbage/skadad-anatomi.aligned.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/armbage/tennisarmbage/skadad-ultraljud.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/bilder/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/ac-ledsartros/ac-ledsartros-ultraljud.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/bursit-axel/bursit-vy-2.original.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/hoft/gmed.original.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/hoftled/kapsel.original.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kalkaxel/kalk-ultraljud.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kalkaxel/kalk.anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/artros-ledband/medial.original.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/kalk/brosk-kalk.original.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/ljumsksmarta-vid-lopning/adduktorsenfaste-ultraljud.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/oversikt/01-kalkaxel.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/oversikt/02-bicepstendinopati.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/oversikt/03-pectoralisruptur.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/oversikt/04-ac-ledsskada.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/oversikt/05-bilder.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/oversikt/06-karpaltunnelsyndrom.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/oversikt/07-loparkna.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/oversikt/08-kna.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/oversikt/09-halsena.20261015c.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/paralabral-cysta/sax.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/supraspinatusruptur/sax-without.original.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/bildinformation/</loc>
-    <lastmod>2026-10-15</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/halsena/bilder/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/halsena/doppler-poster.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/halsena/healthy-anatomi.aligned.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/halsena/healthy-ultraljud.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/halsena/longitudinal-anatomi.aligned.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/halsena/longitudinal-ultraljud.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/halsena/transverse-anatomi.aligned.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/halsena/transverse-ultraljud.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/hyaluronsyra/film/</loc>
-    <lastmod>2026-10-27</lastmod>
-    <video:video>
-      <video:thumbnail_loc>https://www.kansei.se/bilder/filmer/hyaluroninjektion-stockholm.20261020.webp</video:thumbnail_loc>
-      <video:title>Så går en hyaluroninjektion till i Stockholm</video:title>
-      <video:description>Carl-Robert Kårell på Kansei vid Odenplan förklarar preparat, bedömning och ultraljudsvägledning vid hyaluroninjektion. Han visar också ledhålan på en knämodell. Se filmen med svenska undertexter och läs hela textversionen.</video:description>
-      <video:content_loc>https://www.kansei.se/assets/video/hyaluroninjektion-stockholm.20261020.mp4</video:content_loc>
-      <video:publication_date>2026-10-19T11:41:39+02:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/hyaluronsyra/ultraljudsvagledd-injektion/</loc>
-    <lastmod>2026-11-18</lastmod>
-    <video:video>
-      <video:thumbnail_loc>https://www.kansei.se/bilder/filmer/ultraljudsvagledd-hyaluroninjektion.20261020.webp</video:thumbnail_loc>
-      <video:title>Ultraljudsvägledd hyaluroninjektion i Stockholm</video:title>
-      <video:description>Se hur en ultraljudsvägledd hyaluroninjektion går till på Kansei vid Odenplan i Stockholm. Filmen tar upp bedömning, förberedelser, anatomi och uppföljning.</video:description>
-      <video:content_loc>https://www.kansei.se/assets/video/ultraljudsvagledd-hyaluroninjektion.20261020.mp4</video:content_loc>
-      <video:publication_date>2026-10-19T16:01:28+02:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/hyaluronsyra/sinovial-sinogel/film/</loc>
-    <lastmod>2026-10-27</lastmod>
-    <video:video>
-      <video:thumbnail_loc>https://www.kansei.se/bilder/filmer/sinovial-sinogel-pris-bokning.20261020.webp</video:thumbnail_loc>
-      <video:title>Skillnad, pris och bokning för Sinovial och Sinogel</video:title>
-      <video:description>Se Carl-Robert Kårell på Kansei vid Odenplan förklara Sinovial HL 64, Sinogel, priser för en och två leder, direktbokning och valfri konsultation.</video:description>
-      <video:content_loc>https://www.kansei.se/assets/video/sinovial-sinogel-pris-bokning.20261105.mp4</video:content_loc>
-      <video:publication_date>2026-10-20T07:49:48.106Z</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/glutealsenor/bilder/</loc>
-    <lastmod>2026-11-11</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/hoft/gmed.anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/hoft/gmed.original.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/hoft/gmin.anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/hoft/gmin.original.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/hoft/paralabral.anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/hoft/paralabral.original.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/hoftled/bilder/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/produkter/ibsa-sinogel.20261017.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/hoftled/caput.anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/hoftled/caput.original.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/hoftled/jamforelse.anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/hoftled/jamforelse.original.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/hoftled/kapsel.anatomi.realistic.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/hoftled/kapsel.original.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/kna/forkalkad-menisk/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/kalk/brosk-kalk.anatomi.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/kalk/brosk-kalk.original.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/kalk/menisk-jamforelse.anatomi.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/kalk/menisk-jamforelse.original.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/kalk/menisk-narbild.anatomi.20261022.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/kalk/menisk-narbild.original.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/kunskapsbank/kna/ont-pa-utsidan-av-knat/</loc>
-    <lastmod>2026-11-06</lastmod>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/halsena/film/</loc>
-    <lastmod>2026-10-27</lastmod>
-    <video:video>
-      <video:thumbnail_loc>https://www.kansei.se/bilder/ultraljud/halsena/doppler-poster.jpg</video:thumbnail_loc>
-      <video:title>SMI-film av hälsena med tendinos</video:title>
-      <video:description>SMI-film i tvärsnitt med blodflödessignaler i och kring senområdet, bedömda som neovaskularisering av undersökaren. Filmen och längdsnittet visar olika snitt. Anatomilagrets små röda kärlförgreningar är en pedagogisk illustration av kärlfyndet.</video:description>
-      <video:content_loc>https://www.kansei.se/bilder/ultraljud/halsena/doppler-smi.20261016.mp4</video:content_loc>
-      <video:publication_date>2026-10-15T12:00:00+02:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/kalkaxel/film/</loc>
-    <lastmod>2026-10-27</lastmod>
-    <video:video>
-      <video:thumbnail_loc>https://www.kansei.se/bilder/ultraljud/kalkaxel/kalk-film-poster.jpg</video:thumbnail_loc>
-      <video:title>Ultraljudsfilm av kalk i supraspinatussenan</video:title>
-      <video:description>Originalfilm från Kansei som visar kalkinlagringarna i den påverkade supraspinatussenan i närliggande snitt. Fallet omfattar också en samtidig senskada.</video:description>
-      <video:content_loc>https://www.kansei.se/bilder/ultraljud/kalkaxel/kalk-supraspinatus.20261016.mp4</video:content_loc>
-      <video:publication_date>2026-10-12T14:20:50+02:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/kalkaxel/film/dynamiskt-ultraljud/</loc>
-    <lastmod>2026-10-27</lastmod>
-    <video:video>
-      <video:thumbnail_loc>https://www.kansei.se/bilder/ultraljud/kalkaxel/dynamisk-film-poster.jpg</video:thumbnail_loc>
-      <video:title>Dynamiskt ultraljud av supraspinatus under axeltaket</video:title>
-      <video:description>Dynamiskt ultraljud från Kansei av vävnaderna under akromion, skuldertaket. Sekvensen visar området medan armen rör sig.</video:description>
-      <video:content_loc>https://www.kansei.se/bilder/ultraljud/kalkaxel/supraspinatus-under-akromion.20261016.mp4</video:content_loc>
-      <video:publication_date>2026-10-12T14:20:50+02:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/bursit-axel/film/</loc>
-    <lastmod>2026-10-27</lastmod>
-    <video:video>
-      <video:thumbnail_loc>https://www.kansei.se/bilder/ultraljud/bursit-axel/subscapularis-film-poster.jpg</video:thumbnail_loc>
-      <video:title>Ultraljudsfilm av subscapularis från Kansei</video:title>
-      <video:description>Ett kort ultraljudssvep av subscapularis. I slutet syns senan inte i det område till höger som undersökaren beskriver. Filmen kompletterar stillbilderna och bedöms tillsammans med övriga vyer.</video:description>
-      <video:content_loc>https://www.kansei.se/bilder/ultraljud/bursit-axel/subscapularis-film.20261016d.mp4</video:content_loc>
-      <video:publication_date>2026-10-16T00:00:00+02:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/kna/film/</loc>
-    <lastmod>2026-10-27</lastmod>
-    <video:video>
-      <video:thumbnail_loc>https://www.kansei.se/bilder/ultraljud/kna/ledvatska-ultraljud.webp</video:thumbnail_loc>
-      <video:title>Ultraljud av ledvätska ovanför knäskålen</video:title>
-      <video:description>Kanseis ultraljudsfilm av ökad ledvätska i den suprapatellära recessen. Filmen kompletterar stillbilden och anatomiförklaringen på knäsidan.</video:description>
-      <video:content_loc>https://www.kansei.se/bilder/ultraljud/kna/ledvatska.mp4</video:content_loc>
-      <video:publication_date>2026-10-14T11:32:54+02:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/kna/film/bakercysta/</loc>
-    <lastmod>2026-10-27</lastmod>
-    <video:video>
-      <video:thumbnail_loc>https://www.kansei.se/bilder/ultraljud/kna/bakercysta-ultraljud.webp</video:thumbnail_loc>
-      <video:title>Ultraljud av Bakercysta i knävecket</video:title>
-      <video:description>Ultraljudssekvens från Kansei med en Bakercysta. Stillbilden och anatomilagret på sidan förklarar den vätskefyllda förändringen.</video:description>
-      <video:content_loc>https://www.kansei.se/bilder/ultraljud/kna/bakercysta.mp4</video:content_loc>
-      <video:publication_date>2026-10-14T11:32:54+02:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/axel/bicepstendinopati/film/</loc>
-    <lastmod>2026-10-27</lastmod>
-    <video:video>
-      <video:thumbnail_loc>https://www.kansei.se/bilder/ultraljud/bicepssena/doppler-poster.jpg</video:thumbnail_loc>
-      <video:title>Dopplerultraljud av biceps långa sena</video:title>
-      <video:description>Kanseis originalfilm med Doppler av bicepssenan och vävnaderna runt den. Blodflödessignalerna bedöms tillsammans med senans struktur och den kliniska undersökningen.</video:description>
-      <video:content_loc>https://www.kansei.se/bilder/ultraljud/bicepssena/doppler.mp4</video:content_loc>
-      <video:publication_date>2026-10-07T11:46:09+02:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/axel/ac-ledsskada/film/</loc>
-    <lastmod>2026-10-27</lastmod>
-    <video:video>
-      <video:thumbnail_loc>https://www.kansei.se/bilder/ultraljud/ac-led/ac-poster.jpg</video:thumbnail_loc>
-      <video:title>Dopplerfilm av AC-ledregionen efter skada</video:title>
-      <video:description>Originalfilm från Kansei med Doppler av AC-ledregionen efter skada. Filmen kompletterar stillbilderna och jämförelsen med motsatt sida.</video:description>
-      <video:content_loc>https://www.kansei.se/bilder/ultraljud/ac-led/ac-doppler.mp4</video:content_loc>
-      <video:publication_date>2026-10-07T15:24:20+02:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/axel/ac-ledsskada/film/kort-sekvens/</loc>
-    <lastmod>2026-10-27</lastmod>
-    <video:video>
-      <video:thumbnail_loc>https://www.kansei.se/bilder/ultraljud/ac-led/ac-kort-poster.20261015.jpg</video:thumbnail_loc>
-      <video:title>Kort Dopplersekvens av AC-ledregionen efter skada</video:title>
-      <video:description>En andra, kort Dopplersekvens från Kanseis undersökning av AC-ledregionen. Färgsignalerna behöver tolkas i det kliniska sammanhanget.</video:description>
-      <video:content_loc>https://www.kansei.se/bilder/ultraljud/ac-led/ac-doppler-kort.mp4</video:content_loc>
-      <video:publication_date>2026-10-07T15:24:20+02:00</video:publication_date>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/kna/artros-ledband-hyaluron/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/artros-ledband/left.anatomi.20261027.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/artros-ledband/left.original.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/artros-ledband/medial.anatomi.20261027.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/artros-ledband/medial.original.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/artros-ledband/right.anatomi.20261027.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/kna/artros-ledband/right.original.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/axel/supraspinatusruptur/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/supraspinatusruptur/lax-with.anatomi.20261028.svg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/supraspinatusruptur/lax-with.original.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/supraspinatusruptur/lax-without.anatomi.20261028.svg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/supraspinatusruptur/lax-without.original.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/supraspinatusruptur/sax-with.anatomi.20261028.svg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/supraspinatusruptur/sax-with.original.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/supraspinatusruptur/sax-without.anatomi.20261028.svg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.kansei.se/bilder/ultraljud/supraspinatusruptur/sax-without.original.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.kansei.se/ultraljud/kna/artros-ledband-hyaluron/film/</loc>
-    <lastmod>2026-10-31</lastmod>
-    <video:video>
-      <video:thumbnail_loc>https://www.kansei.se/bilder/ultraljud/kna/artros-ledband/film-poster.jpg</video:thumbnail_loc>
-      <video:title>Ultraljud och hyaluroninjektion vid knäartros</video:title>
-      <video:description>Se originalultraljud, anatomibilder och en ultraljudsvägledd Sinovialinjektion i knäleden. Originalfilm från Kansei vid Odenplan i Stockholm.</video:description>
-      <video:content_loc>https://www.kansei.se/bilder/ultraljud/kna/artros-ledband/knaartros-hyaluron.mp4</video:content_loc>
-      <video:publication_date>2026-10-27T15:45:35+01:00</video:publication_date>
-    </video:video>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://www.kansei.se/</loc></url>
+<url><loc>https://www.kansei.se/akupunktur/</loc></url>
+<url><loc>https://www.kansei.se/andra-bedomning/</loc></url>
+<url><loc>https://www.kansei.se/bildinformation/</loc></url>
+<url><loc>https://www.kansei.se/blogg/ac-leden-ont-ovanpa-axeln/</loc></url>
+<url><loc>https://www.kansei.se/blogg/axelsmarta-efter-fall/</loc></url>
+<url><loc>https://www.kansei.se/blogg/bakercysta-svullnad-i-knavecket/</loc></url>
+<url><loc>https://www.kansei.se/blogg/benhinneinflammation-loparens-vanligaste-stopp/</loc></url>
+<url><loc>https://www.kansei.se/blogg/bicepssenan-smarta-framtill-i-axeln/</loc></url>
+<url><loc>https://www.kansei.se/blogg/borja-springa-igen-efter-skada/</loc></url>
+<url><loc>https://www.kansei.se/blogg/de-quervain-ont-vid-tummen/</loc></url>
+<url><loc>https://www.kansei.se/blogg/diskbrack-symtom-forlopp-behandling/</loc></url>
+<url><loc>https://www.kansei.se/blogg/domningar-i-handen-pa-natten/</loc></url>
+<url><loc>https://www.kansei.se/blogg/doppler-vid-ultraljud-av-senor/</loc></url>
+<url><loc>https://www.kansei.se/blogg/dry-needling-vad-ar-det-och-gor-det-ont/</loc></url>
+<url><loc>https://www.kansei.se/blogg/forsta-besoket-hos-naprapat/</loc></url>
+<url><loc>https://www.kansei.se/blogg/forsta-ditt-ultraljudsutlatande/</loc></url>
+<url><loc>https://www.kansei.se/blogg/frusen-skuldra-faser-och-behandling/</loc></url>
+<url><loc>https://www.kansei.se/blogg/ganglion-knol-pa-handleden/</loc></url>
+<url><loc>https://www.kansei.se/blogg/golfarmbage-ont-pa-insidan/</loc></url>
+<url><loc>https://www.kansei.se/blogg/halsenesmarta-vila-racker-inte/</loc></url>
+<url><loc>https://www.kansei.se/blogg/halsporre-plantarfasciit-sa-blir-du-av-med-den/</loc></url>
+<url><loc>https://www.kansei.se/blogg/hoftartros-stelhet-och-gang/</loc></url>
+<url><loc>https://www.kansei.se/blogg/hur-valjer-du-ratt-naprapat/</loc></url>
+<url><loc>https://www.kansei.se/blogg/hyaluronsyra-vid-artros-vad-sager-evidensen/</loc></url>
+<url><loc>https://www.kansei.se/blogg/ischias-nar-ar-det-brattom/</loc></url>
+<url><loc>https://www.kansei.se/blogg/kalkaxel-sa-behandlas-den/</loc></url>
+<url><loc>https://www.kansei.se/blogg/karpaltunnelsyndrom-domningar-i-handerna/</loc></url>
+<url><loc>https://www.kansei.se/blogg/knaartros-vad-du-kan-gora/</loc></url>
+<url><loc>https://www.kansei.se/blogg/langvarig-landryggssmarta/</loc></url>
+<url><loc>https://www.kansei.se/blogg/ljumsksmarta-adduktorer-och-hoft/</loc></url>
+<url><loc>https://www.kansei.se/blogg/loparkna-eller-hopparkna/</loc></url>
+<url><loc>https://www.kansei.se/blogg/meniskbesvar-undersokning-och-rehab/</loc></url>
+<url><loc>https://www.kansei.se/blogg/misstankt-halseneruptur/</loc></url>
+<url><loc>https://www.kansei.se/blogg/mortons-neurom-smarta-i-framfoten/</loc></url>
+<url><loc>https://www.kansei.se/blogg/musarm-nar-armen-sager-ifran/</loc></url>
+<url><loc>https://www.kansei.se/blogg/muskelbristning-hur-allvarlig-ar-den/</loc></url>
+<url><loc>https://www.kansei.se/blogg/nacksmarta-som-stralar-ut-i-armen/</loc></url>
+<url><loc>https://www.kansei.se/blogg/nacksparr-vad-gor-jag-nu/</loc></url>
+<url><loc>https://www.kansei.se/blogg/naprapat-fysioterapeut-kiropraktor-eller-ortoped/</loc></url>
+<url><loc>https://www.kansei.se/blogg/nar-ska-du-soka-vard-for-smarta/</loc></url>
+<url><loc>https://www.kansei.se/blogg/nervultraljud-eller-neurografi/</loc></url>
+<url><loc>https://www.kansei.se/blogg/normalt-ultraljud-men-fortfarande-ont/</loc></url>
+<url><loc>https://www.kansei.se/blogg/ont-i-axeln-nar-du-lyfter-armen/</loc></url>
+<url><loc>https://www.kansei.se/blogg/ont-i-hoften-artros-trokanterit-eller-rygg/</loc></url>
+<url><loc>https://www.kansei.se/blogg/ont-pa-utsidan-av-hoften/</loc></url>
+<url><loc>https://www.kansei.se/blogg/ont-under-rehab-hur-tanka/</loc></url>
+<url><loc>https://www.kansei.se/blogg/patellofemoral-smarta-runt-knaskalen/</loc></url>
+<url><loc>https://www.kansei.se/blogg/prp-eller-hyaluronsyra-vid-knaartros/</loc></url>
+<url><loc>https://www.kansei.se/blogg/prp-eller-kortison/</loc></url>
+<url><loc>https://www.kansei.se/blogg/prp-i-axeln-nar-ar-det-aktuellt/</loc></url>
+<url><loc>https://www.kansei.se/blogg/ryggskott-forsta-48-timmarna/</loc></url>
+<url><loc>https://www.kansei.se/blogg/sa-gar-en-prp-behandling-till/</loc></url>
+<url><loc>https://www.kansei.se/blogg/senbesvar-belastning-och-aterhamtning/</loc></url>
+<url><loc>https://www.kansei.se/blogg/spanningshuvudvark-och-nackbesvar/</loc></url>
+<url><loc>https://www.kansei.se/blogg/spinal-stenos-gangsmarta/</loc></url>
+<url><loc>https://www.kansei.se/blogg/stukad-fotled-belastning-och-rehab/</loc></url>
+<url><loc>https://www.kansei.se/blogg/tennisarmbage-behandling-som-fungerar/</loc></url>
+<url><loc>https://www.kansei.se/blogg/tibialis-posterior-ont-insida-fotled/</loc></url>
+<url><loc>https://www.kansei.se/blogg/triggerfinger-finger-som-fastnar/</loc></url>
+<url><loc>https://www.kansei.se/blogg/ultraljud-eller-magnetkamera/</loc></url>
+<url><loc>https://www.kansei.se/blogg/uppfoljning-efter-naprapatbesok/</loc></url>
+<url><loc>https://www.kansei.se/blogg/vad-hander-vid-en-ultraljudsundersokning/</loc></url>
+<url><loc>https://www.kansei.se/bookings/</loc></url>
+<url><loc>https://www.kansei.se/elektroakupunktur/</loc></url>
+<url><loc>https://www.kansei.se/en/</loc></url>
+<url><loc>https://www.kansei.se/for-vardgivare/</loc></url>
+<url><loc>https://www.kansei.se/forsakring/</loc></url>
+<url><loc>https://www.kansei.se/fragor-och-svar/</loc></url>
+<url><loc>https://www.kansei.se/friskvard/</loc></url>
+<url><loc>https://www.kansei.se/hitta-hit/</loc></url>
+<url><loc>https://www.kansei.se/hitta-hit/bromma/</loc></url>
+<url><loc>https://www.kansei.se/hitta-hit/farsta/</loc></url>
+<url><loc>https://www.kansei.se/hitta-hit/huddinge/</loc></url>
+<url><loc>https://www.kansei.se/hitta-hit/kungsholmen/</loc></url>
+<url><loc>https://www.kansei.se/hitta-hit/lidingo/</loc></url>
+<url><loc>https://www.kansei.se/hitta-hit/nacka/</loc></url>
+<url><loc>https://www.kansei.se/hitta-hit/odenplan/</loc></url>
+<url><loc>https://www.kansei.se/hitta-hit/sodermalm/</loc></url>
+<url><loc>https://www.kansei.se/hitta-hit/sollentuna/</loc></url>
+<url><loc>https://www.kansei.se/hitta-hit/solna/</loc></url>
+<url><loc>https://www.kansei.se/hitta-hit/sundbyberg/</loc></url>
+<url><loc>https://www.kansei.se/hitta-hit/taby/</loc></url>
+<url><loc>https://www.kansei.se/hjalp-mig-boka/</loc></url>
+<url><loc>https://www.kansei.se/hyaluronsyra/</loc></url>
+<url><loc>https://www.kansei.se/hyaluronsyra/axel/</loc></url>
+<url><loc>https://www.kansei.se/hyaluronsyra/film/</loc></url>
+<url><loc>https://www.kansei.se/hyaluronsyra/hoft/</loc></url>
+<url><loc>https://www.kansei.se/hyaluronsyra/infor-och-efter/</loc></url>
+<url><loc>https://www.kansei.se/hyaluronsyra/kna/</loc></url>
+<url><loc>https://www.kansei.se/hyaluronsyra/sinovial-sinogel/</loc></url>
+<url><loc>https://www.kansei.se/hyaluronsyra/sinovial-sinogel/film/</loc></url>
+<url><loc>https://www.kansei.se/hyaluronsyra/ultraljudsvagledd-injektion/</loc></url>
+<url><loc>https://www.kansei.se/infor-besoket/</loc></url>
+<url><loc>https://www.kansei.se/injektioner/</loc></url>
+<url><loc>https://www.kansei.se/injektioner/armbage/</loc></url>
+<url><loc>https://www.kansei.se/injektioner/axel/</loc></url>
+<url><loc>https://www.kansei.se/injektioner/fot/</loc></url>
+<url><loc>https://www.kansei.se/injektioner/hand/</loc></url>
+<url><loc>https://www.kansei.se/injektioner/hoft/</loc></url>
+<url><loc>https://www.kansei.se/injektioner/kna/</loc></url>
+<url><loc>https://www.kansei.se/kliniken/dina-personuppgifter/</loc></url>
+<url><loc>https://www.kansei.se/kliniken/journal-och-sekretess/</loc></url>
+<url><loc>https://www.kansei.se/kliniken/legitimerad-vard/</loc></url>
+<url><loc>https://www.kansei.se/kliniken/patientforsakring/</loc></url>
+<url><loc>https://www.kansei.se/kliniken/synpunkter-pa-varden/</loc></url>
+<url><loc>https://www.kansei.se/kontakt/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/axel/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/axel/ont-i-axeln-pa-natten/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/axel/rotatorkuffbesvar/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/guider/andra-bedomning/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/guider/barn-som-haltar/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/guider/bula-i-ljumsken/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/guider/fem-anvandningsomraden-for-ultraljud/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/guider/forbered-barnet-infor-ultraljud/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/guider/fragor-fore-injektion/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/guider/kan-det-vara-gallsten/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/guider/knol-pa-axeln/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/guider/knol-pa-halsen/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/guider/knol-pa-underarmen/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/guider/knol-vid-armbagen/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/guider/knolar-i-hand-och-handled/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/guider/massage-eller-naprapati/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/guider/ny-knol-i-armhalan/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/guider/ont-i-axeln/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/guider/rorelse-pa-ultraljud/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/guider/skoldkortelknol-sa-tolkas-eu-tirads/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/guider/ultraljudets-roll-vid-diagnos/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/guider/undersok-brosten-sjalv/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/guider/vadskada-tillbaka-till-idrott/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/kna/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/kna/ont-i-knat-i-trappor/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/kna/ont-pa-utsidan-av-knat/</loc></url>
+<url><loc>https://www.kansei.se/kunskapsbank/kna/svullet-kna/</loc></url>
+<url><loc>https://www.kansei.se/naprapati-med-ultraljud/</loc></url>
+<url><loc>https://www.kansei.se/naprapati-och-rehab/</loc></url>
+<url><loc>https://www.kansei.se/naprapati/</loc></url>
+<url><loc>https://www.kansei.se/om-oss/</loc></url>
+<url><loc>https://www.kansei.se/omdomen/</loc></url>
+<url><loc>https://www.kansei.se/patientinformation/</loc></url>
+<url><loc>https://www.kansei.se/patientportal/</loc></url>
+<url><loc>https://www.kansei.se/priser/</loc></url>
+<url><loc>https://www.kansei.se/prp/</loc></url>
+<url><loc>https://www.kansei.se/rehabilitering/</loc></url>
+<url><loc>https://www.kansei.se/team/carl-robert-karell/</loc></url>
+<url><loc>https://www.kansei.se/team/magnus-wennerlund/</loc></url>
+<url><loc>https://www.kansei.se/tjanster/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/aaa-screening/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/armbage/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/armhala/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/axel/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/axel/ac-ledsartros/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/axel/ac-ledsartros/film/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/axel/ac-ledsskada/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/axel/ac-ledsskada/film/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/axel/ac-ledsskada/film/kort-sekvens/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/axel/bicepstendinopati/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/axel/bicepstendinopati/film/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/axel/frusen-skuldra/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/axel/paralabral-cysta/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/axel/pectoralisruptur/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/axel/supraspinatusruptur/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/bakercysta/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/barn/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/barn/armbage/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/barn/axel/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/barn/fot/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/barn/fotled/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/barn/hand-handled/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/barn/hoft/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/barn/kna/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/benens-artarer/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/bicepssena-axel/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/bilder/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/brack/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/buk-och-organ/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/buk/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/bursit-axel/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/bursit-axel/film/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/de-quervain/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/dvt-arm/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/dvt-ben/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/fot-fotled/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/fot/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/fotled/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/fotledsstukning/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/ganglion-handled/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/glutealsenor/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/glutealsenor/bilder/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/halsena/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/halsena/bilder/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/halsena/film/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/hand-handled/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/hand-handled/karpaltunnelsyndrom/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/hoft-ljumske/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/hoft-ljumske/ljumsksmarta-vid-lopning/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/hoftled/bilder/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/kalkaxel/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/kalkaxel/film/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/kalkaxel/film/dynamiskt-ultraljud/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/karpaltunnel/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/kna/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/kna/artros-ledband-hyaluron/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/kna/artros-ledband-hyaluron/film/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/kna/film/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/kna/film/bakercysta/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/kna/forkalkad-menisk/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/knolar-och-mjukdelar/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/knolar/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/lar-muskulatur/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/lever-och-gallblasa/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/loparkna/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/muskelbristning/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/muskler-och-leder/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/nacke-och-hals/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/nacke/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/njurar-och-urinvagar/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/overarm/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/patellarsena/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/plantarfascia/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/quadricepssena/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/rotatorkuff/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/skoldkortel/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/svullet-kna/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/tarm/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/tennisarmbage/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/tennisarmbage/bilder/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/ulnarisnerv/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/underarm/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/underben/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/vad/</loc></url>
+<url><loc>https://www.kansei.se/ultraljud/vaskulart/</loc></url>
+<url><loc>https://www.kansei.se/utrustning/</loc></url>
+<url><loc>https://www.kansei.se/mina-bokningar/</loc></url>
 </urlset>

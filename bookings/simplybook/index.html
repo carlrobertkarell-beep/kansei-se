@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta content="default-src 'none'; script-src 'self' https://widget.simplybook.it/v2/widget/widget.js 'sha256-CyFsYSduh/6a7+3EqLBbNcjZbY3rNg/p/c6mkdGRYqE='; style-src 'unsafe-inline'; frame-src https://kansei.simplybook.it; base-uri 'none'; form-action 'none'" http-equiv="Content-Security-Policy">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Tidsbokning hos Kansei</title>
+<style>body{margin:0;background:#f2eae7;color:#135269;font:16px/1.5 system-ui}#load294,#direct294{padding:1.3rem;color:inherit}iframe{display:block;width:100%;min-height:94vh;border:none}</style>
+</head>
+<body>
+<p id="load294" role="status">Hämtar lediga tider …</p>
+<a id="direct294" href="https://kansei.simplybook.it/v2/#book" target="_blank" rel="noopener noreferrer" hidden>Öppna i SimplyBook ↗</a>
+<div id="calendar294"></div>
+<script src="https://widget.simplybook.it/v2/widget/widget.js"></script>
+<script>(function(){
+ const url=new URL(location.href);
+ const valid=[2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39];
+ const id=Number(url.searchParams.get('service'));
+ const selected=valid.includes(id);
+ const callback=url.searchParams.get('sbwc');
+ const route=new URL('/bookings/simplybook/',location.origin);
+ if(selected)route.searchParams.set('service',id);
+ if(callback)route.searchParams.set('sbwc',callback);
+ if(location.href!==route.href)history.replaceState(null,'',route.href);
+ const link=document.getElementById('direct294');
+ if(selected)link.href+='/service/'+id;
+ link.hidden=window.parent!==window;
+ const config={"widget_type":"iframe","url":"https://kansei.simplybook.it","theme":"default","theme_settings":{"timeline_hide_unavailable":"1","hide_past_days":"0","timeline_show_end_time":"0","timeline_modern_display":"as_slots","sb_base_color":"#135269","display_item_mode":"block","booking_nav_bg_color":"#135269","body_bg_color":"#f2eae7","sb_review_image":"","dark_font_color":"#135269","light_font_color":"#ffffff","btn_color_1":"#32e2c6","sb_company_label_color":"#ffffff","hide_img_mode":"1","show_sidebar":"0","sb_busy":"#c8c8c4","sb_available":"#cde8df"},"timeline":"modern","datepicker":"top_calendar","is_rtl":false,"app_config":{"clear_session":0,"allow_switch_to_ada":0,"predefined":[]}};
+ // Set permission before the browser starts the first navigation. Mounting
+ // the iframe first and then changing allow misses that navigation in Chrome.
+ const holder=document.createElement('div');
+ config.container_id=holder;
+ if(selected&&!callback){
+  config.app_config.predefined={service:String(id)};
+  config.navigate='book/service/'+id;
+ }
+ const status=document.getElementById('load294');
+ try {
+   window.widget=new SimplybookWidget(config);
+   const frame=holder.querySelector('iframe');
+   if(!frame)throw new Error('Missing booking widget');
+   frame.allow='payment https://kansei.simplybook.it';
+   frame.title='Boka tid hos Kansei';
+   window.widget.frame=frame;
+   document.getElementById('calendar294').replaceChildren(holder);
+   status.remove();
+ } catch {
+   link.hidden=false;
+   status.textContent='Bokningen kunde inte visas. Fortsätt direkt i SimplyBook.';
+ }
+})();</script>
+</body></html>
